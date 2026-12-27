@@ -30,7 +30,8 @@ I build IKOI's products alone, part-time, and I use AI coding tools heavily. Thi
 - Every change reached `main` through a pull request that I merged.
 - CI results before merging. In MedSecure, the first CI run caught a test-setup bug, which was fixed on the branch before I approved the merge.
 
-> **[To confirm, Sujith]** How you review a pull request (for example, reading the diff or running the app in your codespace), and anything you wrote or changed by hand.
+- How I review a pull request: I read the diff on GitHub, and I have run some checks in my codespace. I plan to do more hands-on testing there as the products grow.
+- Almost all the code is written by AI. I make the occasional small change by hand.
 
 ## How I used AI coding tools
 
@@ -58,7 +59,7 @@ I used **Claude** (Anthropic), mainly through **Claude Code**, as a pair program
 
 Tests, CI and my review are how I check that.
 
-> **[To confirm, Sujith]** Any other AI tools you used (for example ChatGPT or GitHub Copilot), and anything above that doesn't match how you worked.
+**Other AI tools.** I also use ChatGPT, Gemini and other assistants for brainstorming, research and second-opinion checks. The code and documents in the repositories were written with Claude.
 
 ---
 
