@@ -46,7 +46,7 @@ Java 21 · Spring Boot 4.1 · Spring Security · Python 3.13 · FastAPI · psyco
 - [Architecture](architecture.md)
 - [Security design](security-design.md)
 - [Technical design: decisions, testing and code samples](technical-design.md)
-- [How it was built](../how-it-was-built.md)
+- [How IKOI products are built](../how-it-was-built.md)
 - Source: [private repository](https://github.com/sujsubha/ikoi-medsecure), access on request
 
 ---

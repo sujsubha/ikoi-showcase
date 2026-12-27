@@ -3,7 +3,7 @@
 ## Key engineering decisions
 
 1. **One writer for business data.** Only the Java backend writes business tables. The Python worker returns results, and Java validates, stores and audits them. One write path means one place for validation, access control and audit.
-2. **A job queue inside PostgreSQL, not a message broker.** Jobs are rows claimed with `FOR UPDATE SKIP LOCKED`, with leases, retries with backoff, and a sweeper for crashed workers. That's durable and transactional with no extra infrastructure, which suits a single-developer project.
+2. **A job queue inside PostgreSQL, not a message broker.** Jobs are rows claimed with `FOR UPDATE SKIP LOCKED`, with leases, retries with backoff, and a sweeper for crashed workers. That's durable and transactional with no extra infrastructure, which suits a small, independently developed project.
 3. **Rules enforced by the database.** Insert-only audit, no deletes, immutable file provenance and organization-consistent keys are enforced by PostgreSQL constraints, triggers and privileges, and tested directly in SQL.
 4. **Corroboration is computed, not asserted** *(designed, M3)*. Three articles quoting one report count as one source. Independence is worked out from report lineage, source ownership and shared evidence, and the analyst sees why.
 

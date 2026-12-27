@@ -6,7 +6,7 @@
 
 IKOI develops software applications focused on healthcare-related and wellness workflows, where safety, privacy, and responsible data handling are important considerations.
 
-The projects are early-stage and developed independently, with AI coding tools supporting implementation, testing, debugging, and documentation. See [How It Was Built](how-it-was-built.md) for more about the development approach.
+The projects are early-stage and developed independently, with AI coding tools supporting implementation, testing, debugging, and documentation. See [How IKOI Products Are Built](how-it-was-built.md) for more about the development approach.
 
 This repository serves as the public project portfolio, featuring product overviews, architecture, technology choices, and selected screenshots. Application source code is maintained in separate private repositories and can be shared upon request.
 

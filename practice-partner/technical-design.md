@@ -4,7 +4,7 @@
 
 1. **A fixed three-step AI pipeline, not autonomous agents.** The order of work never changes (extract, draft, validate), so a fixed pipeline is easier to test, evaluate and audit than an agent that picks its own steps.
 2. **Human approval enforced in the data model.** The core promise, that nothing becomes a record without the therapist's approval, shouldn't depend on the UI. The design requires an approval audit event before an approved note can exist. *Designed; built with the AI pipeline.*
-3. **One application and one database.** One person operates this, so the backend, front end and (later) AI calls live in one Spring Boot app, and PostgreSQL holds everything, including future search. Fewer moving parts to secure, back up and pay for.
+3. **One application and one database.** A small operation runs this, so the backend, front end and (later) AI calls live in one Spring Boot app, and PostgreSQL holds everything, including future search. Fewer moving parts to secure, back up and pay for.
 4. **Synthetic data only until a security checklist passes.** No real client data enters the system until items like encryption, MFA, least-privilege roles and a tested backup restore are done. This keeps privacy risk at zero while the system is young.
 
 ## How it's tested

@@ -41,7 +41,7 @@ Java 25 · Spring Boot 4.2 · Spring Security (OIDC) · React 19 · TypeScript �
 
 - [Architecture](architecture.md)
 - [Technical design: decisions, testing and code samples](technical-design.md)
-- [How it was built](../how-it-was-built.md)
+- [How IKOI products are built](../how-it-was-built.md)
 - Source: [private repository](https://github.com/sujsubha/ikoi-practice-partner), access on request
 
 ---
