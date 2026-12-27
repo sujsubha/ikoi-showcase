@@ -2,11 +2,13 @@
 
 **Software Engineering · Applied AI · Cybersecurity**
 
-## About IKOI
+## IKOI — Software & AI Projects
 
-IKOI is my software company. I'm **Sujith, Software Architect**, its founder, and I design and build its products. IKOI works in healthcare-related areas, where safety, privacy and careful data handling matter as much as features. Both products are early-stage and built by one person, with AI coding tools used openly ([how I built this](how-i-built-this.md)).
+IKOI develops software applications focused on healthcare-related and wellness workflows, where safety, privacy, and responsible data handling are important considerations.
 
-This repository is the public portfolio. The application code lives in separate repositories; source access can be shared on request.
+The projects are early-stage and developed independently, with AI coding tools supporting implementation, testing, debugging, and documentation. See [How I Built This](how-i-built-this.md) for more about the development approach.
+
+This repository serves as the public project portfolio, featuring product overviews, architecture, technology choices, and selected screenshots. Application source code is maintained in separate private repositories and can be shared upon request.
 
 ## Projects
 
