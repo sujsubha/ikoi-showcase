@@ -23,7 +23,7 @@ flowchart LR
 
 ```mermaid
 stateDiagram-v2
-    direction LR
+    direction TB
     [*] --> NOTES_SUBMITTED
     NOTES_SUBMITTED --> EXTRACTED: LLM extracts facts
     EXTRACTED --> DRAFTED: LLM drafts SOAP note

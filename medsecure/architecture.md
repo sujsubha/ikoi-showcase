@@ -3,23 +3,16 @@
 A Java backend is the only part that writes business data. A Python worker does the processing work and hands results back. PostgreSQL is both the database and the job queue, so there's no message broker to run.
 
 ```mermaid
-flowchart LR
+flowchart TB
     B["Browser<br/>React + TypeScript"] -->|"session cookie, CSRF"| FE["Web server<br/>serves the UI, forwards /api"]
-    FE --> BE
-
-    subgraph BE["Java backend (Spring Boot)"]
-        ID["Identity and access"]
-        AUD["Audit"]
-        ART["Artifacts"]
-        JOB["Jobs and result handling"]
-    end
+    FE --> BE["<b>Java backend (Spring Boot)</b><br/>identity and access · audit · artifacts · jobs<br/><i>the only writer of business data</i>"]
 
     BE -->|"reads and writes"| DB[("PostgreSQL 18<br/>data + job queue")]
     BE -->|"stores files by SHA-256"| FS[("Artifact storage")]
 
-    W["Python worker<br/>FastAPI health endpoint"] -->|"claims jobs, renews leases"| DB
-    W -->|"reads files (read-only)"| FS
-    W -->|"submits results"| JOB
+    DB <-->|"claims jobs, renews leases"| W["Python worker<br/>processes files"]
+    FS -->|"read-only"| W
+    W -->|"submits results"| BE
 ```
 
 ## What happens when a file is uploaded
